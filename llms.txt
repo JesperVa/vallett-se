@@ -1,6 +1,6 @@
 # Jesper Vallett
 
-> Jesper Vallett is a Senior Software Engineer based in Älmhult, Sweden, with extensive experience in full-stack development, systems programming, 3D pipeline engineering, microservice architecture, and applied AI/ML workflows. This site serves as a personal portfolio and professional landing page.
+> Jesper Vallett is a Software Engineer at Intui (https://intui.ai), based in Älmhult, Sweden, with extensive experience in full-stack development, systems programming, 3D pipeline engineering, microservice architecture, and applied AI/ML workflows. This site serves as a personal portfolio and professional landing page.
 
 ## Resources
 

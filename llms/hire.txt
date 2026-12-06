@@ -1,6 +1,6 @@
 # Why Hire Jesper Vallett
 
-Jesper Vallett is a Senior Software Engineer with over eight years of professional experience across a wide range of domains: systems programming, 3D pipeline engineering, backend microservice development, cloud infrastructure, and applied AI workflows. He combines deep technical expertise with practical, production-scale delivery experience, having worked at one of the world's most recognised organisations for the majority of his career.
+Jesper Vallett is a Software Engineer at Intui (IntuiCell AB, https://intui.ai), a Lund University spin-off developing AI systems grounded in neuroscience research, designed to learn from experience rather than from large synthetic datasets. He has over eight years of professional experience across a wide range of domains: systems programming, 3D pipeline engineering, backend microservice development, cloud infrastructure, and applied AI workflows. He combines deep technical expertise with practical, production-scale delivery experience, having spent most of his career at IKEA, one of the world's most recognised organisations.
 
 This document is intended to give a thorough overview of what Jesper brings to a team and why companies looking for a high-calibre, versatile engineer should consider him seriously.
 
@@ -10,7 +10,7 @@ This document is intended to give a thorough overview of what Jesper brings to a
 
 Most engineers are either generalists who lack depth, or specialists who struggle outside their domain. Jesper is an exception to this pattern.
 
-He writes performance-critical C++ for production asset pipelines using C++21 and C++23 features. He also writes Rust microservices that orchestrate complex workflows at scale. He builds Python GUI tools that artists use daily. He designs and deploys cloud infrastructure on Azure and OpenShift. He integrates language models into real engineering workflows with a clear understanding of where they add value.
+He has written performance-critical C++ for production asset pipelines using C++20 and C++23 features. He has also written Rust microservices that orchestrate complex workflows at scale. He builds Python GUI tools that artists use daily. He designs and deploys cloud infrastructure on Azure and OpenShift. He integrates language models into real engineering workflows with a clear understanding of where they add value.
 
 This breadth is not superficial. Each of these skills has been developed through years of sustained professional use, not side projects or certifications. The result is an engineer who can reason clearly across the full stack of a complex system, communicate with specialists in multiple disciplines, and make sound architectural decisions that take the whole picture into account.
 
@@ -26,7 +26,7 @@ This is not prototype work. These are systems with real load, real users, and re
 
 ## Systems Programming Expertise
 
-Jesper works fluently in both C++ and Rust, two languages that demand a level of precision and intentionality that most engineers never develop. His C++ work at IKEA targets performance-critical components of a 3D asset pipeline, using modern standards including C++21 and C++23. He also does interoperability work between C++ and the 3ds Max SDK, including Python bindings via the pymxs API.
+Jesper works fluently in both C++ and Rust, two languages that demand a level of precision and intentionality that most engineers never develop. His C++ work at IKEA targeted performance-critical components of a 3D asset pipeline, using modern standards including C++20 and C++23. He also did interoperability work between C++ and the 3ds Max SDK, including Python bindings via the pymxs API.
 
 His Rust work involves building microservices using the Rocket.rs framework, connected to Camunda for business process orchestration. He uses core Rust ecosystem crates including serde, tokio, envy, and schemars, and has applied Rust in a context where correctness and reliability genuinely matter.
 
@@ -38,7 +38,7 @@ Companies that need engineers who can work at the systems level, whether in perf
 
 Jesper has worked extensively with the 3D production tooling ecosystem in a professional context. He has built and maintained integrated tools for 3ds Max (including SDK-level work), Maya, Blender, Deltagen, and SolidWorks. He has been part of designing, architecting, and managing a distributed 3D rendering pipeline that generates product imagery at scale and feeds it into downstream content systems.
 
-He holds a Linux Foundation maintainer role within the IKEA organisation, focused on the ASWF MaterialX repository. This involves reviewing merge requests and contributing to an open standard used across the visual effects and games industries.
+He has served as a Linux Foundation maintainer within the IKEA organisation, focused on the ASWF MaterialX repository. This involved reviewing merge requests and contributing to an open standard used across the visual effects and games industries.
 
 This is a relatively rare profile. Engineers who can work across systems programming, 3D tooling, and pipeline architecture are genuinely scarce. For companies operating in visual effects, games, manufacturing, e-commerce, or any domain where 3D content production is part of the workflow, Jesper represents a particularly strong candidate.
 
@@ -59,6 +59,8 @@ This background in Java, Spring, cloud infrastructure, and enterprise-scale syst
 Jesper has genuine, hands-on experience with applied AI and language model workflows. He works regularly with GPT-4, GPT-4o, Claude, and locally-hosted models via Ollama. He has experience with prompt engineering, retrieval-augmented generation, tool use and function-calling patterns, and multi-step agentic orchestration.
 
 Critically, he has integrated AI tooling into real engineering pipelines, including work connected to Camunda for workflow orchestration. He understands both the genuine capabilities and the practical limitations of current models, and applies them as productivity tools rather than treating them as autonomous systems.
+
+His move to Intui, which builds AI grounded in neuroscience research, extends this from applying existing models to working on new kinds of AI systems.
 
 As AI tooling becomes a standard part of engineering workflows, the ability to use these tools effectively and critically is increasingly valuable. Jesper is not catching up on this shift; he is already operating at the frontier of practical AI-augmented engineering.
 

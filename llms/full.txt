@@ -1,6 +1,6 @@
 # Jesper Vallett — Full Profile
 
-Jesper Vallett is a software engineer with over eight years of professional experience spanning backend systems development, 3D pipeline engineering, B2B e-commerce platforms, and applied artificial intelligence and machine learning workflows. He is based in Älmhult, Sweden, and is currently employed at IKEA, where he works on internal 3D content pipelines and tooling infrastructure.
+Jesper Vallett is a software engineer with over eight years of professional experience spanning backend systems development, 3D pipeline engineering, B2B e-commerce platforms, and applied artificial intelligence and machine learning workflows. He is based in Älmhult, Sweden, and is currently a Software Engineer at Intui (IntuiCell AB, https://intui.ai), a Lund University spin-off developing AI systems grounded in neuroscience research, designed to learn from experience rather than from large synthetic datasets. Before Intui he spent several years at IKEA, most recently on internal 3D content pipelines and tooling infrastructure.
 
 Jesper has a strong polyglot background and is comfortable working across the full spectrum of software development, from low-level C++ performance work and Rust-based microservices, to Python scripting and automation, to modern Java/Spring Boot backends, to cloud infrastructure on Azure and OpenShift. He values clean architecture, good tooling, and reproducible systems.
 
@@ -20,12 +20,19 @@ His experience with ML extends beyond language models. He has an academic and pr
 
 ## Work Experience
 
+### Intui — Software Engineer
+**2026 to Present**
+
+Jesper works as a Software Engineer at Intui (IntuiCell AB, https://intui.ai), a Lund University spin-off developing AI systems grounded in neuroscience research, designed to learn from experience rather than from large synthetic datasets.
+
+---
+
 ### IKEA — Software Engineer, 3D Pipeline and Tooling
-**September 2023 to Present | Älmhult, Sweden**
+**September 2023 to 2026 | Älmhult, Sweden**
 
-Jesper is a core contributor to IKEA's internal 3D asset pipeline, a large-scale distributed system responsible for generating product renders and delivering them to content workflows across the organisation. His responsibilities span several technical areas:
+Jesper was a core contributor to IKEA's internal 3D asset pipeline, a large-scale distributed system responsible for generating product renders and delivering them to content workflows across the organisation. His responsibilities spanned several technical areas:
 
-- C++ development on critical, performance-intensive components of the asset pipeline. Utilises modern C++ standards (C++21 and C++23).
+- C++ development on critical, performance-intensive components of the asset pipeline. Used modern C++ standards (C++20 and C++23).
 - Interoperability development between C++ and the 3ds Max SDK, with Python bindings using the pymxs API.
 - Integrated DCC tooling for multiple 3D applications: 3ds Max, Maya, Blender, Deltagen, and SolidWorks. Tools streamline the day-to-day work of internal 3D artists and pipeline operators.
 - Python development using libraries and frameworks including PyQt (GUI tooling), FastAPI (internal APIs), and Poetry (dependency management).
@@ -34,7 +41,7 @@ Jesper is a core contributor to IKEA's internal 3D asset pipeline, a large-scale
 - NoSQL data management using MongoDB to organise large datasets of 3D article metadata.
 - Platform deployment using OpenShift/OCP for containerised production environments.
 - CI/CD pipeline development for deploying web applications and Azure Functions using Azure DevOps.
-- Open source contribution: Linux Foundation maintainer role within the IKEA organisation, reviewing and assisting with merge requests for the ASWF MaterialX repository.
+- Open source contribution: served as a Linux Foundation maintainer within the IKEA organisation, reviewing and assisting with merge requests for the ASWF MaterialX repository.
 
 ---
 
@@ -73,7 +80,7 @@ One of the core developers on a leading B2B e-commerce platform used by thousand
 ## Skills
 
 ### Languages
-- C++ (C++11, C++14, C++21, C++23)
+- C++ (C++11, C++14, C++20, C++23)
 - Rust
 - Java (8, 11, 17, 21)
 - Python

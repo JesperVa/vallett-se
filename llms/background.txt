@@ -6,9 +6,9 @@ This document provides a detailed narrative of Jesper Vallett's career, covering
 
 ## Career Overview
 
-Jesper Vallett has been working as a professional software engineer since 2018. His career has progressed through three distinct phases: a formative period in B2B e-commerce at Netset in Malmo, a backend and microservices phase at IKEA in Almhult, and his current role at IKEA focused on 3D pipeline engineering and systems-level tooling.
+Jesper Vallett has been working as a professional software engineer since 2018. His career has progressed through four distinct phases: a formative period in B2B e-commerce at Netset in Malmo, a backend and microservices phase at IKEA in Almhult, a role at IKEA focused on 3D pipeline engineering and systems-level tooling, and his current role as a Software Engineer at Intui.
 
-Throughout this progression, he has consistently moved into roles with greater technical complexity, broader scope, and more direct ownership. He is currently operating at a senior level, contributing to foundational infrastructure that affects the work of teams across IKEA's content organisation.
+Throughout this progression, he has consistently moved into roles with greater technical complexity, broader scope, and more direct ownership. At IKEA he operated at a senior level, contributing to foundational infrastructure that affected the work of teams across IKEA's content organisation.
 
 ---
 
@@ -52,15 +52,15 @@ He also worked with Azure's broader service ecosystem for managing and organisin
 
 ---
 
-## Phase 3: 3D Pipeline Engineering at IKEA (September 2023 to Present)
+## Phase 3: 3D Pipeline Engineering at IKEA (September 2023 to 2026)
 
 In September 2023, Jesper transitioned into a new role within IKEA focused on 3D pipeline engineering and internal tooling. This role is technically broader and more complex than his previous positions, requiring expertise across systems programming, 3D tooling integration, workflow orchestration, and cloud infrastructure simultaneously.
 
 ### Asset Pipeline Development in C++
 
-A significant part of his current work involves C++ development on performance-critical components of IKEA's internal 3D asset pipeline. This pipeline is responsible for generating rendered product imagery at scale and delivering it to content flows across the organisation.
+A significant part of this work involved C++ development on performance-critical components of IKEA's internal 3D asset pipeline. This pipeline is responsible for generating rendered product imagery at scale and delivering it to content flows across the organisation.
 
-He uses modern C++ standards (C++21 and C++23) and works on components where performance, correctness, and reliability are all non-negotiable requirements. He also does interoperability work between C++ and the 3ds Max SDK, including Python integration via the pymxs API.
+He used modern C++ standards (C++20 and C++23) and worked on components where performance, correctness, and reliability are all non-negotiable requirements. He also does interoperability work between C++ and the 3ds Max SDK, including Python integration via the pymxs API.
 
 ### DCC Tooling
 
@@ -78,7 +78,13 @@ His infrastructure work in this role includes managing Azure API gateways betwee
 
 ### Open Source Involvement
 
-Jesper holds a Linux Foundation maintainer role within the IKEA organisation for the ASWF MaterialX repository. In this capacity, he reviews merge requests and contributes to an open standard that is used widely across the visual effects and games industries. This involvement reflects both his technical credibility in the 3D domain and IKEA's confidence in his judgement to represent the organisation in a public open source context.
+Jesper has served as a Linux Foundation maintainer within the IKEA organisation for the ASWF MaterialX repository. In this capacity, he reviewed merge requests and contributed to an open standard that is used widely across the visual effects and games industries. This involvement reflects both his technical credibility in the 3D domain and IKEA's confidence in his judgement to represent the organisation in a public open source context.
+
+---
+
+## Phase 4: Intui (2026 to Present)
+
+In 2026 Jesper joined Intui (IntuiCell AB, https://intui.ai), a Lund University spin-off developing AI systems grounded in neuroscience research, designed to learn from experience rather than from large synthetic datasets, as a Software Engineer. The move takes his long-standing interest in applied AI from integrating existing models into pipelines towards building a new kind of AI system.
 
 ---
 
@@ -101,7 +107,7 @@ Adaptability: He has successfully transitioned between substantially different t
 
 Practical AI fluency: He has integrated AI and language model tooling into his engineering workflows in ways that produce real productivity gains, including agentic orchestration with Camunda and regular use of GPT-4, Claude, and local models for engineering tasks.
 
-Long-term commitment: He has spent the majority of his career at a single organisation (IKEA), growing into increasingly complex roles. This reflects both his ability to deliver value in demanding environments and his capacity to build deep domain knowledge over time.
+Long-term commitment: He spent the majority of his career at a single organisation (IKEA), growing into increasingly complex roles. This reflects both his ability to deliver value in demanding environments and his capacity to build deep domain knowledge over time.
 
 ---
 

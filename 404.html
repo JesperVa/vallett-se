@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <title>Page not found — Jesper Vallett</title>
+    <link rel="icon" href="/img/favicon-48.png" type="image/png" sizes="48x48">
+    <link rel="icon" href="/img/favicon-192.png" type="image/png" sizes="192x192">
+    <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+    <link rel="stylesheet" href="/vallett-se.css">
+</head>
+<body class="home-page">
+    <main class="home">
+        <header class="identity identity--centered">
+            <h1>Page not found</h1>
+            <p class="job-title">The page you are looking for does not exist or has moved.</p>
+        </header>
+        <nav aria-label="Site links">
+            <ul class="action-list action-list--row">
+                <li><a class="action-btn" href="/">Go to the homepage</a></li>
+            </ul>
+        </nav>
+    </main>
+
+    <script src="/analytics.js"></script>
+    <script>
+        window.siteAnalytics.countPageView('/404' + location.pathname, document.title);
+    </script>
+</body>
+</html>

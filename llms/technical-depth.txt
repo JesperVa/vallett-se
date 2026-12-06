@@ -8,9 +8,9 @@ This document provides a detailed breakdown of Jesper Vallett's technical skills
 
 ### C++
 
-Jesper writes C++ professionally in a performance-critical context. His current work involves developing components of a large-scale 3D asset pipeline at IKEA, where throughput and latency directly affect the speed at which product content reaches downstream systems.
+Jesper writes C++ professionally in a performance-critical context. At IKEA he developed components of a large-scale 3D asset pipeline, where throughput and latency directly affect the speed at which product content reaches downstream systems.
 
-He uses modern C++ standards, specifically C++21 and C++23, and applies contemporary language features deliberately rather than defaulting to older idioms. His C++ work also includes interoperability development with the 3ds Max SDK, integrating native plugin functionality with Python scripting layers via the pymxs API. This kind of cross-language interop work requires a solid understanding of both the C++ object model and the constraints of the embedding environment.
+He uses modern C++ standards, specifically C++20 and C++23, and applies contemporary language features deliberately rather than defaulting to older idioms. His C++ work also includes interoperability development with the 3ds Max SDK, integrating native plugin functionality with Python scripting layers via the pymxs API. This kind of cross-language interop work requires a solid understanding of both the C++ object model and the constraints of the embedding environment.
 
 He has been writing C++ professionally since 2023 in this context, building on a foundation established during academic work including a published case study on 3D game development.
 
@@ -65,7 +65,7 @@ Jesper has hands-on integration experience with the following DCC (Digital Conte
 
 He has been part of designing, architecting, and managing a distributed pipeline at IKEA that generates 3D renders of product articles and delivers them to content flows within the organisation. This involves coordinating multiple DCCs, render systems, databases, and downstream content APIs.
 
-He also holds a Linux Foundation maintainer role within IKEA for the ASWF MaterialX repository, reviewing and assisting with merge requests on an open standard used widely in the visual effects and games industries.
+He has also served as a Linux Foundation maintainer within IKEA for the ASWF MaterialX repository, reviewing and assisting with merge requests on an open standard used widely in the visual effects and games industries.
 
 ---
 
@@ -81,7 +81,7 @@ Jesper has practical Azure experience across several service areas:
 
 ### OpenShift and Kubernetes
 
-He deploys and manages production environments using OpenShift/OCP, and has managed Docker containers in Kubernetes clusters in a previous IKEA role. He is comfortable with container orchestration at a practical operational level.
+At IKEA he deployed and managed production environments using OpenShift/OCP, and in an earlier IKEA role managed Docker containers in Kubernetes clusters. He is comfortable with container orchestration at a practical operational level.
 
 ### Docker
 

@@ -1,6 +1,7 @@
 # Allow all crawlers
 User-agent: *
-Disallow:
+# Raw markdown sources duplicate the published article pages
+Disallow: /posts/*.md
 
 # AI / LLM crawlers — explicitly welcome
 User-agent: GPTBot

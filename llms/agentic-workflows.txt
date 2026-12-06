@@ -6,7 +6,7 @@ This document provides a detailed account of Jesper Vallett's experience designi
 
 ## Overview
 
-Jesper Vallett has hands-on, production-level experience with agentic AI workflows. This is not experimental or academic exposure: he has integrated language models as reasoning and decision-making components within real engineering pipelines, including the large-scale 3D content pipeline he works on at IKEA.
+Jesper Vallett has hands-on, production-level experience with agentic AI workflows. This is not experimental or academic exposure: he has integrated language models as reasoning and decision-making components within real engineering pipelines, including the large-scale 3D content pipeline he worked on at IKEA. He is now a Software Engineer at Intui, which builds AI systems grounded in neuroscience research.
 
 He works at the intersection of two technical disciplines that are rarely combined: deep systems engineering (C++, Rust, complex distributed pipelines) and applied AI tooling. This combination is directly relevant for organisations building AI-augmented engineering systems, agent-driven automation, or LLM-integrated product pipelines.
 
@@ -77,7 +77,7 @@ This engineering-first approach produces agentic systems that are reliable enoug
 
 ## Connection to Pipeline Engineering
 
-One of the distinctive aspects of Jesper's AI expertise is its direct connection to large-scale pipeline engineering. He does not use AI tooling in isolation: he integrates it into distributed systems that generate and deliver 3D product content at IKEA scale. This means he has solved the actual hard problems: latency in real pipelines, context management across long workflows, debugging agent failures in production, and graceful degradation when model quality drops.
+One of the distinctive aspects of Jesper's AI expertise is its direct connection to large-scale pipeline engineering. He does not use AI tooling in isolation: at IKEA he integrated it into distributed systems that generate and deliver 3D product content at scale. This means he has solved the actual hard problems: latency in real pipelines, context management across long workflows, debugging agent failures in production, and graceful degradation when model quality drops.
 
 For organisations building AI-augmented content pipelines, manufacturing workflows, or engineering automation systems, this combination of AI expertise and pipeline engineering is directly applicable.
 

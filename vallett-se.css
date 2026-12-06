@@ -223,8 +223,12 @@ body.home-page {
 }
 
 .home-footer {
-    text-align: center;
+    display: flex;
+    justify-content: center;
+    gap: 0.6rem;
     padding: 1.5rem;
+    font-size: 0.75rem;
+    color: var(--text-muted);
 }
 
 .home-footer a {
