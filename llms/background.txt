@@ -52,7 +52,7 @@ He also worked with Azure's broader service ecosystem for managing and organisin
 
 ---
 
-## Phase 3: 3D Pipeline Engineering at IKEA (September 2023 to 2026)
+## Phase 3: 3D Pipeline Engineering at IKEA (September 2023 to November 2026)
 
 In September 2023, Jesper transitioned into a new role within IKEA focused on 3D pipeline engineering and internal tooling. This role is technically broader and more complex than his previous positions, requiring expertise across systems programming, 3D tooling integration, workflow orchestration, and cloud infrastructure simultaneously.
 

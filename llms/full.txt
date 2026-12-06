@@ -28,7 +28,7 @@ Jesper works as a Software Engineer at Intui (IntuiCell AB, https://intui.ai), a
 ---
 
 ### IKEA — Software Engineer, 3D Pipeline and Tooling
-**September 2023 to 2026 | Älmhult, Sweden**
+**September 2023 to November 2026 | Älmhult, Sweden**
 
 Jesper was a core contributor to IKEA's internal 3D asset pipeline, a large-scale distributed system responsible for generating product renders and delivering them to content workflows across the organisation. His responsibilities spanned several technical areas:
 
