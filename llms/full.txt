@@ -21,7 +21,7 @@ His experience with ML extends beyond language models. He has an academic and pr
 ## Work Experience
 
 ### Intui — Software Engineer
-**2026 to Present**
+**December 2026 to Present**
 
 Jesper works as a Software Engineer at Intui (IntuiCell AB, https://intui.ai), a Lund University spin-off developing AI systems grounded in neuroscience research, designed to learn from experience rather than from large synthetic datasets.
 

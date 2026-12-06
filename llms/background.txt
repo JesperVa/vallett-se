@@ -82,9 +82,9 @@ Jesper has served as a Linux Foundation maintainer within the IKEA organisation 
 
 ---
 
-## Phase 4: Intui (2026 to Present)
+## Phase 4: Intui (December 2026 to Present)
 
-In 2026 Jesper joined Intui (IntuiCell AB, https://intui.ai), a Lund University spin-off developing AI systems grounded in neuroscience research, designed to learn from experience rather than from large synthetic datasets, as a Software Engineer. The move takes his long-standing interest in applied AI from integrating existing models into pipelines towards building a new kind of AI system.
+In December 2026 Jesper joined Intui (IntuiCell AB, https://intui.ai), a Lund University spin-off developing AI systems grounded in neuroscience research, designed to learn from experience rather than from large synthetic datasets, as a Software Engineer. The move takes his long-standing interest in applied AI from integrating existing models into pipelines towards building a new kind of AI system.
 
 ---
 
