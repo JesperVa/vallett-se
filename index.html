@@ -34,6 +34,8 @@
     <meta property="og:description" content="Software Engineer at Intui, building neuroscience-based AI. Previously 3D pipeline, systems and backend engineering at IKEA.">
     <meta property="og:url" content="https://vallett.se/">
     <meta property="og:image" content="https://vallett.se/img/full_size_profile.jpg">
+    <meta property="og:site_name" content="Jesper Vallett">
+    <meta property="og:image:alt" content="Portrait of Jesper Vallett">
     <meta property="og:locale" content="en_GB">
     <meta property="profile:first_name" content="Jesper">
     <meta property="profile:last_name" content="Vallett">
@@ -52,6 +54,7 @@
     {
       "@context": "https://schema.org",
       "@type": "Person",
+      "@id": "https://vallett.se/#person",
       "name": "Jesper Vallett",
       "url": "https://vallett.se",
       "email": "jesper@vallett.se",
@@ -80,6 +83,19 @@
         "AI/ML Workflows", "Agentic AI", "LLM Integration",
         "Retrieval-Augmented Generation", "MongoDB", "PostgreSQL"
       ]
+    }
+    </script>
+
+    <!-- Structured data: WebSite (lets Google show "Jesper Vallett" as the site name) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "@id": "https://vallett.se/#website",
+      "url": "https://vallett.se/",
+      "name": "Jesper Vallett",
+      "inLanguage": "en",
+      "publisher": { "@id": "https://vallett.se/#person" }
     }
     </script>
 
