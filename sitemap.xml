@@ -1,18 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
     <loc>https://vallett.se/</loc>
-    <lastmod>2026-06-28</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
 
   <url>
-    <loc>https://vallett.se/blog.html</loc>
-    <lastmod>2026-06-28</lastmod>
-    <changefreq>weekly</changefreq>
+    <loc>https://vallett.se/view-hidden-reddit-profile-history/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>yearly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://vallett.se/posts/images/see_hidden_reddit_profile/reddit_history.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://vallett.se/posts/images/see_hidden_reddit_profile/hidden_history.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://vallett.se/posts/images/see_hidden_reddit_profile/add_friend.png</image:loc>
+    </image:image>
   </url>
 
   <url>

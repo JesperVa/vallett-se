@@ -9,6 +9,13 @@
 
     <meta name="robots" content="index, follow">
 
+    <!-- Old blog links (/#see_hidden_reddit_profile) moved to their own page -->
+    <script>
+        if (location.hash === '#see_hidden_reddit_profile') {
+            location.replace('/view-hidden-reddit-profile-history/');
+        }
+    </script>
+
     <!-- Favicon -->
     <link rel="icon" href="/img/profile.png" type="image/png">
 
@@ -47,10 +54,11 @@
       "url": "https://vallett.se",
       "email": "jesper@vallett.se",
       "image": "https://vallett.se/img/full_size_profile.jpg",
-      "jobTitle": "Senior Software Engineer",
+      "jobTitle": "Software Engineer",
       "worksFor": {
         "@type": "Organization",
-        "name": "IKEA"
+        "name": "Intui",
+        "url": "https://intui.ai"
       },
       "address": {
         "@type": "PostalAddress",
@@ -75,65 +83,49 @@
     <title>Jesper Vallett — Senior Software Engineer</title>
     <link rel="stylesheet" href="vallett-se.css">
 </head>
-<body>
-    <div class="layout">
+<body class="home-page">
+    <main class="home">
 
-        <!-- ── Left: profile panel ─────────────────────────────── -->
-        <aside class="profile-panel">
-            <div class="page">
+        <header class="identity identity--centered">
+            <img class="avatar avatar--large"
+                 src="img/profile.png"
+                 alt="Jesper Vallett — profile photo"
+                 width="140" height="140">
+            <h1>Jesper Vallett</h1>
+            <p class="job-title">Software Engineer at <a href="https://intui.ai" target="_blank" rel="noopener noreferrer">Intui</a></p>
+            <p class="location">Älmhult, Sweden</p>
+        </header>
 
-                <header class="identity">
-                    <img class="avatar"
-                         src="img/profile.png"
-                         alt="Jesper Vallett — profile photo"
-                         width="110" height="110">
-                    <h1>Jesper Vallett</h1>
-                    <p class="job-title">Senior Software Engineer</p>
-                    <address class="email">
-                        <a href="mailto:jesper@vallett.se">jesper@vallett.se</a>
-                    </address>
-                </header>
+        <nav aria-label="Profile links">
+            <ul class="action-list action-list--row">
+                <li>
+                    <a class="action-btn" href="https://github.com/jesperva"
+                       target="_blank" rel="noopener noreferrer">GitHub</a>
+                </li>
+                <li>
+                    <a class="action-btn" href="https://www.linkedin.com/in/jesper-vallett/"
+                       target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                </li>
+                <li>
+                    <a class="action-btn" href="/files/Jesper_Vallett_CV.pdf"
+                       target="_blank" rel="noopener noreferrer">CV — PDF</a>
+                </li>
+            </ul>
+        </nav>
 
-                <main>
-                    <nav aria-label="Profile links">
-                        <ul class="action-list">
-                            <li>
-                                <a class="action-btn" href="https://github.com/jesperva"
-                                   target="_blank" rel="noopener noreferrer">GitHub</a>
-                            </li>
-                            <li>
-                                <a class="action-btn" href="https://www.linkedin.com/in/jesper-vallett/"
-                                   target="_blank" rel="noopener noreferrer">LinkedIn</a>
-                            </li>
-                            <li>
-                                <a class="action-btn" href="/files/Jesper_Vallett_CV.pdf"
-                                   target="_blank" rel="noopener noreferrer">CV — PDF</a>
-                            </li>
-                            <!-- Blog button: visible on mobile only -->
-                            <li class="mobile-only">
-                                <a class="action-btn" href="/blog.html">Blog</a>
-                            </li>
-                            <li>
-                                <a class="action-btn" href="/privacy.html">Privacy</a>
-                            </li>
-                        </ul>
-                    </nav>
-                </main>
+        <address class="email">
+            <a href="mailto:jesper@vallett.se">jesper@vallett.se</a>
+        </address>
 
-            </div>
-        </aside>
+    </main>
 
-        <!-- ── Right: blog panel ───────────────────────────────── -->
-        <section class="blog-panel" aria-label="Blog">
-            <div class="blog-inner" id="blog-content">
-                <p class="blog-loading">Loading…</p>
-            </div>
-        </section>
-
-    </div>
+    <footer class="home-footer">
+        <a href="/privacy.html">Privacy</a>
+    </footer>
 
     <script src="analytics.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
-    <script src="blog.js"></script>
+    <script>
+        window.siteAnalytics.countPageView(location.pathname, document.title);
+    </script>
 </body>
 </html>

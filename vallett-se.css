@@ -141,6 +141,103 @@ h1 {
     outline-offset: 2px;
 }
 
+/* ── Landing page (single centred profile card) ───────────── */
+body.home-page {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.home {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1.8rem;
+    padding: 4rem 1.6rem 2rem;
+    text-align: center;
+    animation: home-fade-in 0.5s ease-out both;
+}
+
+@keyframes home-fade-in {
+    from { opacity: 0; transform: translateY(8px); }
+    to   { opacity: 1; transform: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .home { animation: none; }
+}
+
+.identity--centered {
+    align-items: center;
+    padding-bottom: 0;
+}
+
+.avatar--large {
+    width: 140px;
+    height: 140px;
+    margin-bottom: 1rem;
+    box-shadow: 0 0 0 6px var(--surface), 0 10px 40px rgba(0, 0, 0, 0.5);
+}
+
+.home h1 {
+    font-size: 2rem;
+}
+
+.home .job-title {
+    font-size: 0.95rem;
+}
+
+.job-title a {
+    color: var(--text);
+    text-decoration: underline;
+    text-decoration-color: var(--accent-red);
+    text-underline-offset: 3px;
+    transition: color 0.15s ease;
+}
+
+.job-title a:hover {
+    color: #ffffff;
+}
+
+.location {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+}
+
+.action-list--row {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.6rem;
+}
+
+.action-list--row .action-btn {
+    padding: 0.45em 1.1em;
+    font-size: 0.82rem;
+}
+
+.home .email {
+    margin-top: -0.4rem;
+}
+
+.home-footer {
+    text-align: center;
+    padding: 1.5rem;
+}
+
+.home-footer a {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    text-decoration: none;
+    transition: color 0.15s ease;
+}
+
+.home-footer a:hover {
+    color: var(--text);
+}
+
 /* Mobile-only blog button hidden on desktop */
 .mobile-only {
     display: none;
@@ -352,6 +449,7 @@ h1 {
 
 .prose img {
     max-width: 100%;
+    height: auto;
     border-radius: 6px;
     margin-top: 1rem;
 }

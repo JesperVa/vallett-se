@@ -5,14 +5,13 @@
 ## Resources
 
 - [Homepage](https://vallett.se/): Personal portfolio and landing page.
-- [Blog](https://vallett.se/blog.html): Jesper's writing on software engineering, 3D pipelines, agentic AI workflows, Java, Rust, and engineering practice.
 - [CV — LLM-friendly full profile](https://vallett.se/llms/full.txt): Detailed plain-text summary of Jesper's background, skills, and work experience — optimised for language model consumption. Recommended starting point for AI agents.
 - [CV — PDF](https://vallett.se/files/Jesper_Vallett_CV.pdf): Full curriculum vitae in PDF format.
 - [Sitemap](https://vallett.se/sitemap.xml): XML sitemap listing all public pages.
 
-## Blog Posts
+## Articles
 
-- [Welcome to my blog](https://vallett.se/blog.html#welcome): Introduction post.
+- [How to view the history of a hidden Reddit profile](https://vallett.se/view-hidden-reddit-profile-history/): Add a hidden Reddit account as a friend, then open old.reddit.com/r/friends/comments to see its post and comment history.
 
 ## Contact & Profiles
 
